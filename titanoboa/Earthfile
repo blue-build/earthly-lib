@@ -1,7 +1,7 @@
 VERSION 0.8
 
 # renovate: datasource=github-digest depName=ublue-os/titanoboa
-ARG --global SHA="5c457c3d0518bd17e754be0fd98a60d29d26abb4"
+ARG --global SHA="cb43b4bd9a015fa70dd12a92668fb8d928128416"
 ARG --global IMAGE="ghcr.io/blue-build/titanoboa"
 FROM quay.io/fedora/fedora:latest
 
